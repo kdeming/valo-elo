@@ -1,0 +1,7 @@
+{
+    "riot_api_key": "",
+    "player_name": "",
+    "player_tag": "",
+    "update_interval_seconds": 10,
+    "server_port": 5000
+}
